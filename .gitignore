@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+dwave.conf
+secrets.json
+
+# Operating system
+.DS_Store
+Thumbs.db
