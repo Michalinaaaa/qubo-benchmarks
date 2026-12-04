@@ -1,27 +1,22 @@
-# Python
+
 __pycache__/
-*.pyc
-*.pyo
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Testing
+*.py[cod]
 .pytest_cache/
 .coverage
-
-# IDE
+htmlcov/
+venv/
+.venv/
+env/
 .vscode/
 .idea/
-
-# Credentials
 .env
 .env.*
 dwave.conf
-secrets.json
-
-# Operating system
+credentials.json
 .DS_Store
 Thumbs.db
+*.tmp
+*.log
+build/
+dist/
+*.egg-info/
